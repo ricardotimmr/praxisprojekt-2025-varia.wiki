@@ -17,11 +17,11 @@ Dieses Wiki dient als zentrale Dokumentationsplattform für:
 
 ## Navigation
 
-- <a href="https://miro.com/app/board/uXjVLCCKknk=" target="_blank">ADR-Map & Konzeptvisualisierung (Miro-Board)</a>  
-- [Exposé-Erstellung & Themenfindung](./Exposé)  
-- [Technologierecherche & Vergleich](./Technologien)  
-- [Entwurf & Prototyping](./Prototyping)  
-- [Projektplanung & Meilensteine](./Zeitplan)
+👉 <a href="https://miro.com/app/board/uXjVLCCKknk=" target="_blank">ADR-Map & Konzeptvisualisierung (Miro-Board)</a>  
+👉 [Exposé-Erstellung & Themenfindung](./Exposé)  
+👉 [Technologierecherche & Vergleich](./Technologien)  
+👉 [Entwurf & Prototyping](./Prototyping)  
+👉 [Projektplanung & Meilensteine](./Zeitplan)
 
 ## Hinweise
 
