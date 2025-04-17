@@ -1,5 +1,3 @@
-# Weekly Documentation
-
 ## Woche vom 08.04. bis 14.04.2025
 
 ### Aktivitäten
