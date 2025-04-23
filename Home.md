@@ -17,12 +17,12 @@ Dieses Wiki dient als zentrale Dokumentationsplattform für:
 
 ## Navigation
 
-👉 <a href="https://miro.com/app/board/uXjVLCCKknk=" target="_blank">Miro-Board</a>  
-👉 [Commits Guideline](./Commits-Guideline)
-👉 [Marktrecherche](./Marktrecherche)
-👉 [Stakeholderanalyse](./Stakeholderanalyse)
-👉 [Themenfeldanalyse](./Themenfeldanalyse)
-👉 [Weekly Documentation](./Weekly-Documentation) 
+-👉 <a href="https://miro.com/app/board/uXjVLCCKknk=" target="_blank">Miro-Board</a>  
+-👉 [Commits Guideline](./Commits-Guideline)
+-👉 [Marktrecherche](./Marktrecherche)
+-👉 [Stakeholderanalyse](./Stakeholderanalyse)
+-👉 [Themenfeldanalyse](./Themenfeldanalyse)
+-👉 [Weekly Documentation](./Weekly-Documentation) 
 
 ## Kontakt & Support
 
