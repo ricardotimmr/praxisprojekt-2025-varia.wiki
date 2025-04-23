@@ -140,14 +140,16 @@ Die bestehende Tool-Landschaft bietet keine moderne, visuell fokussierte Lösung
    Am Ende wird eine gegliederte Checkliste generiert (z. B. *Morning Items*, *Transition Area*, *Bike Case* etc.), die gespeichert oder ausgedruckt werden kann.
 
 ## Screenshots
-1. Auswahl: Distanz, Reiseart, Wechselzonen  
-2. Auswahl: Kleidung & Ausrüstung  
-3. Auswahl: Detaillierungsgrad  
-4. Ergebnisliste mit Kategorien
-
+1. Auswahl: Distanz, Reiseart, Wechselzonen 
 <img width="853" alt="Screenshot 2025-04-23 at 13 20 22" src="https://github.com/user-attachments/assets/980b59ed-839e-40ee-aab6-6bb2ea57dbfb" />
+ 
+2. Auswahl: Kleidung & Ausrüstung
 <img width="847" alt="Screenshot 2025-04-23 at 13 20 31" src="https://github.com/user-attachments/assets/25ed031d-906f-4db4-9e59-cb173c3f1414" />
+  
+3. Auswahl: Detaillierungsgrad 
 <img width="841" alt="Screenshot 2025-04-23 at 13 20 37" src="https://github.com/user-attachments/assets/94f79c14-b6d4-4019-a4cc-7be85eb0635a" />
+ 
+4. Ergebnisliste mit Kategorien
 <img width="1238" alt="Screenshot 2025-04-23 at 13 20 46" src="https://github.com/user-attachments/assets/63700651-1d44-4a77-9fec-a3ac9b8cee15" />
 
 ## Bewertung
