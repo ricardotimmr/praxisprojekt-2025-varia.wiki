@@ -27,7 +27,7 @@ Für Fragen oder Support wende dich bitte an das Entwicklungsteam:
 
 - **Projektbetreuer**: Volker Schaefer  
   [Projektseite](https://th-koeln.github.io/mi-bachelor-praxisprojektseminar/)
-- **Entwicklungsteam Mitglieder:**[Ricardo Timm](https://github.com/ricardotimmr) 
+- **Entwicklungsteam Mitglieder:** [Ricardo Timm](https://github.com/ricardotimmr) 
 
 ## Hinweise
 
