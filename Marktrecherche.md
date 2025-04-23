@@ -94,7 +94,7 @@ Diese Nische ist aktuell kaum besetzt – und bietet daher sowohl konzeptionell 
 
 ---
 
-## ❌ Lücken am Markt
+## Lücken am Markt
 
 - Keine visuelle, interaktive Lösung für Ausrüstungsplanung  
 - Bestehende Tools sind textbasiert, veraltet oder nicht auf Wettkampf-Abläufe abgestimmt  
