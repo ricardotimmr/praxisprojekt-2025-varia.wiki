@@ -19,7 +19,7 @@ Dieses Wiki dient als zentrale Dokumentationsplattform für:
 
 - <a href="https://miro.com/app/board/uXjVLCCKknk=" target="_blank">Miro-Board</a>  
 - [Commits Guideline](./Commits-Guideline)
-- [Concept Map](-/Concept-Map)
+- [Concept Map](./Concept-Map)
 - [Marktrecherche](./Marktrecherche)
 - [Stakeholderanalyse](./Stakeholderanalyse)
 - [Themenfeldanalyse](./Themenfeldanalyse)
