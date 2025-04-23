@@ -14,6 +14,7 @@ Entwicklung einer modularen Komponentensammlung für interaktive Produktdarstell
 - Fokus auf UX, CI-Anpassung und technische Integrierbarkeit
 - Module als wiederverwendbare Web Components
 
+**Concept Map V1**
 ![Praxisprojekt - Conceptmap](https://github.com/user-attachments/assets/fcbc3007-ab7b-49ce-bbf9-d0a9ecebfb27)
 
 ---
