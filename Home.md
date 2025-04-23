@@ -19,7 +19,15 @@ Dieses Wiki dient als zentrale Dokumentationsplattform für:
 
 👉 <a href="https://miro.com/app/board/uXjVLCCKknk=" target="_blank">Miro-Board</a>  
 👉 [Commits Guideline](./Commits-Guideline)  
-👉 [Weekly Documentation](./Weekly-Documentation)  
+👉 [Weekly Documentation](./Weekly-Documentation) 
+
+## Kontakt & Support
+
+Für Fragen oder Support wende dich bitte an das Entwicklungsteam:
+
+- **Projektbetreuer**: Volker Schaefer  
+  [Projektseite](https://th-koeln.github.io/mi-bachelor-praxisprojektseminar/)
+- **Entwicklungsteam Mitglieder:**[Ricardo Timm](https://github.com/ricardotimmr) 
 
 ## Hinweise
 
