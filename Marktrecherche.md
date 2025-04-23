@@ -47,7 +47,7 @@ Einige Tools fokussieren sich auf die Darstellung einzelner Aspekte (z. B. 3D 
 
 ---
 
-## Marktlücke / Positionierung des Projekts
+## 4. Marktlücke / Positionierung des Projekts
 
 Das geplante Tool schließt eine interessante Lücke zwischen generischen Page Buildern, technischen Komponentenbibliotheken und spezialisierten Konfiguratoren:
 
@@ -60,7 +60,7 @@ Das geplante Tool schließt eine interessante Lücke zwischen generischen Page B
 
 ---
 
-## Fazit
+## 5. Fazit
 
 Es existieren viele Tools rund um Webseiten, Designsysteme und Produktvisualisierung – aber kaum eins adressiert den konkreten Use Case:
 
@@ -70,9 +70,7 @@ Diese Nische ist aktuell kaum besetzt – und bietet daher sowohl konzeptionell 
 
 # Marktrecherche – Web-App zur interaktiven Planung von Wettkampfausrüstung für Ausdauersportler:innen
 
-## Existierende Tools & Apps (Packlisten / Checklisten für Wettkämpfe)
-
-## 1. Triathlon Checklist Apps
+## 1. Existierende Tools & Apps (Packlisten / Checklisten für Wettkämpfe)
 
 | Name                             | Plattform      | Beschreibung                                                   | Schwächen                                                       |
 |----------------------------------|----------------|----------------------------------------------------------------|-----------------------------------------------------------------|
@@ -84,7 +82,7 @@ Diese Nische ist aktuell kaum besetzt – und bietet daher sowohl konzeptionell 
 
 ---
 
-## Webbasierte Tools (vergleichbare Features, aber kein direkter Wettbewerb)
+## 2. Webbasierte Tools (vergleichbare Features, aber kein direkter Wettbewerb)
 
 | Tool                     | Beschreibung                                                            | Relevanz                                                   |
 |--------------------------|-------------------------------------------------------------------------|-------------------------------------------------------------|
@@ -94,7 +92,7 @@ Diese Nische ist aktuell kaum besetzt – und bietet daher sowohl konzeptionell 
 
 ---
 
-## Lücken am Markt
+## 3. Lücken am Markt
 
 - Keine visuelle, interaktive Lösung für Ausrüstungsplanung  
 - Bestehende Tools sind textbasiert, veraltet oder nicht auf Wettkampf-Abläufe abgestimmt  
@@ -104,7 +102,7 @@ Diese Nische ist aktuell kaum besetzt – und bietet daher sowohl konzeptionell 
 
 ---
 
-## Mein Tool – Positionierung
+## 4. Mein Tool – Positionierung
 
 | Merkmal                        | Bestehende Tools              | Mein Tool                                  |
 |-------------------------------|-------------------------------|------------------------------------------------|
@@ -118,7 +116,7 @@ Diese Nische ist aktuell kaum besetzt – und bietet daher sowohl konzeptionell 
 
 ---
 
-## Fazit
+## 5. Fazit
 
 Die bestehende Tool-Landschaft bietet keine moderne, visuell fokussierte Lösung zur strukturierten Planung von Wettkampfausrüstung.  
 **Mein Tool** schließt diese Lücke mit einer UX- und komponentenzentrierten Web-App, die sowohl funktional als auch emotional die Bedürfnisse von Ausdauersportler:innen anspricht – vor, während und nach dem Wettkampf.
