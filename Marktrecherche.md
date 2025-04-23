@@ -1,7 +1,7 @@
-# Marktrecherche – Tools zur interaktiven Produktdarstellung im Web
-
-## Ziel der Recherche
+# Ziel der Recherche
 Herausfinden, welche vergleichbaren Tools oder Systeme es bereits gibt, wie sie funktionieren, welche Zielgruppen sie bedienen und wo das geplante Tool eine Lücke schließen kann.
+
+# Marktrecherche – Tools zur interaktiven Produktdarstellung im Web
 
 ---
 
