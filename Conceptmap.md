@@ -34,5 +34,5 @@ Ein Tool zur Planung und Visualisierung der persönlichen Wettkampfausrüstung, 
 
 Steht noch aus...
 
-Die Concept Maps sind im Miro-Board einsehbar:  
+Die Concept Maps sind auch im Miro-Board einsehbar:  
 - [Zum Miro-Board](https://miro.com/app/board/uXjVLCCKknk=)
