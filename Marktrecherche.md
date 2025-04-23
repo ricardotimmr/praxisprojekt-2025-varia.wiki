@@ -164,8 +164,7 @@ Die bestehende Tool-Landschaft bietet keine moderne, visuell fokussierte Lösung
 | **Plattform**                | Web-basiert, responsiv                                 |
 
 ## Einschränkungen
-
-- Keine Möglichkeit zur **individuellen Erweiterung** der Liste mit zusätzlichen Items  
+ 
 - **Keine Visualisierung** oder Icons für Ausrüstungsgegenstände  
 - **Kein komponentenbasiertes System** für Anpassungen oder Drag & Drop  
 - Nicht geeignet für andere Sportarten wie Laufen oder Radsport alleine  
