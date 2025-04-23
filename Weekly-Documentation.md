@@ -16,7 +16,7 @@
 
 **Aktivitäten**
 - Erstellung des GitHub-Repositories inkl. erster Projektstruktur (README, Wiki)
-- Visuelle Konzeption des Projekts begonnen (Miro-Board: Architekturüberlegungen, Komponentenstruktur)
+- Visuelle Konzeption des Projekts begonnen Miro-Board
 
 ---
 
