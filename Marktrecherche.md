@@ -120,3 +120,61 @@ Diese Nische ist aktuell kaum besetzt – und bietet daher sowohl konzeptionell 
 
 Die bestehende Tool-Landschaft bietet keine moderne, visuell fokussierte Lösung zur strukturierten Planung von Wettkampfausrüstung.  
 **Mein Tool** schließt diese Lücke mit einer UX- und komponentenzentrierten Web-App, die sowohl funktional als auch emotional die Bedürfnisse von Ausdauersportler:innen anspricht – vor, während und nach dem Wettkampf.
+
+# Marktrecherche: TriChecklist.com
+
+[TriChecklist.com](https://trichecklist.com) ist ein spezialisiertes Online-Tool zur Erstellung von Packlisten für Triathlon-Wettkämpfe. Die Website führt Nutzer:innen durch einen schrittweisen Prozess, in dem grundlegende Wettkampfparameter abgefragt werden, bevor am Ende eine personalisierte Liste ausgegeben wird.
+
+## Funktionsweise (Screenshots siehe unten)
+
+1. **Distanz & Logistik**  
+   Nutzer:innen wählen zunächst die Wettkampfdistanz (z. B. Sprint, Olympisch, Half, Full) sowie Reisetyp (z. B. Flugreise, Autofahrt) und Umkleide-Situation (eine oder mehrere Transition Zones).
+
+2. **Ausrüstungsstil & Setup**  
+   Im zweiten Schritt wird abgefragt, ob ein Einteiler oder Zweiteiler getragen wird, ob Radschuhe verwendet werden, sowie welcher Helmtyp genutzt wird.
+
+3. **Detailgrad der Liste**  
+   Es folgt die Entscheidung zwischen einer ausführlichen („detailed“) oder einer minimalistischen („streamlined“) Liste.
+
+4. **Ergebnisliste**  
+   Am Ende wird eine gegliederte Checkliste generiert (z. B. *Morning Items*, *Transition Area*, *Bike Case* etc.), die gespeichert oder ausgedruckt werden kann.
+
+## Screenshots
+1. Auswahl: Distanz, Reiseart, Wechselzonen  
+2. Auswahl: Kleidung & Ausrüstung  
+3. Auswahl: Detaillierungsgrad  
+4. Ergebnisliste mit Kategorien
+
+<img width="853" alt="Screenshot 2025-04-23 at 13 20 22" src="https://github.com/user-attachments/assets/980b59ed-839e-40ee-aab6-6bb2ea57dbfb" />
+<img width="847" alt="Screenshot 2025-04-23 at 13 20 31" src="https://github.com/user-attachments/assets/25ed031d-906f-4db4-9e59-cb173c3f1414" />
+<img width="841" alt="Screenshot 2025-04-23 at 13 20 37" src="https://github.com/user-attachments/assets/94f79c14-b6d4-4019-a4cc-7be85eb0635a" />
+<img width="1238" alt="Screenshot 2025-04-23 at 13 20 46" src="https://github.com/user-attachments/assets/63700651-1d44-4a77-9fec-a3ac9b8cee15" />
+
+## Bewertung
+
+| Kriterium                     | Bewertung                                              |
+|------------------------------|--------------------------------------------------------|
+| **Visuelle Interaktivität**  | Eingabeprozess schlicht, aber klar strukturiert       |
+| **Drag & Drop / Modularität**| Nicht vorhanden – keine individuelle Listenbearbeitung |
+| **Sportart-Abdeckung**       | Nur für Triathlon                                      |
+| **UX/UI-Fokus**              | Funktional, aber nicht visuell oder animiert          |
+| **Exportmöglichkeiten**      | Nur Speichern & Drucken, kein interaktives Teilen     |
+| **Plattform**                | Web-basiert, responsiv                                 |
+
+## Einschränkungen
+
+- Keine Möglichkeit zur **individuellen Erweiterung** der Liste mit zusätzlichen Items  
+- **Keine Visualisierung** oder Icons für Ausrüstungsgegenstände  
+- **Kein komponentenbasiertes System** für Anpassungen oder Drag & Drop  
+- Nicht geeignet für andere Sportarten wie Laufen oder Radsport alleine  
+- Keine **Teambasierte Nutzung** oder geteilte Templates möglich
+
+## Relevanz für das eigene Projekt
+
+TriChecklist.com zeigt, dass ein klar strukturierter Abfrageprozess hilfreich sein kann, jedoch fehlt es an:
+- **visueller und emotionaler Ansprache**
+- **modularer Anpassbarkeit**
+- **Wettkampf-übergreifender Nutzbarkeit**
+
+Das geplante Tool kann sich durch genau diese Punkte differenzieren und durch ein stärker auf Interaktion, Wiederverwendbarkeit und visuelles Design fokussiertes System eine klar erkennbare Lücke schließen.
+
