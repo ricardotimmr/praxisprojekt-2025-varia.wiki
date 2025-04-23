@@ -68,7 +68,11 @@ Es existieren viele Tools rund um Webseiten, Designsysteme und Produktvisualisie
 
 Diese Nische ist aktuell kaum besetzt – und bietet daher sowohl konzeptionell als auch wirtschaftlich viel Potenzial.
 
+---
+
 # Marktrecherche – Web-App zur interaktiven Planung von Wettkampfausrüstung für Ausdauersportler:innen
+
+---
 
 ## 1. Existierende Tools & Apps (Packlisten / Checklisten für Wettkämpfe)
 
@@ -120,6 +124,8 @@ Diese Nische ist aktuell kaum besetzt – und bietet daher sowohl konzeptionell 
 
 Die bestehende Tool-Landschaft bietet keine moderne, visuell fokussierte Lösung zur strukturierten Planung von Wettkampfausrüstung.  
 **Mein Tool** schließt diese Lücke mit einer UX- und komponentenzentrierten Web-App, die sowohl funktional als auch emotional die Bedürfnisse von Ausdauersportler:innen anspricht – vor, während und nach dem Wettkampf.
+
+---
 
 # Marktrecherche: TriChecklist.com
 
