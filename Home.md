@@ -18,7 +18,10 @@ Dieses Wiki dient als zentrale Dokumentationsplattform für:
 ## Navigation
 
 👉 <a href="https://miro.com/app/board/uXjVLCCKknk=" target="_blank">Miro-Board</a>  
-👉 [Commits Guideline](./Commits-Guideline)  
+👉 [Commits Guideline](./Commits-Guideline)
+👉 [Marktrecherche](https://github.com/ricardotimmr/praxisprojekt-2025/wiki/Marktrecherche)
+👉 [Stakeholderanalyse](https://github.com/ricardotimmr/praxisprojekt-2025/wiki/Stakeholderanalyse)
+👉 [Themenfeldanalyse](https://github.com/ricardotimmr/praxisprojekt-2025/wiki/Themenfeldanalyse)
 👉 [Weekly Documentation](./Weekly-Documentation) 
 
 ## Kontakt & Support
