@@ -29,6 +29,10 @@ Ein Tool zur Planung und Visualisierung der persönlichen Wettkampfausrüstung, 
 - Features: Drag & Drop Packlisten, Export-Funktion, Checklisten
 - Kontextfaktoren: Trainingsvorbereitung, Wettkampfplanung
 
+**Concept Map V1**
+![Praxisprojekt - Conceptmap](https://github.com/user-attachments/assets/47be7d26-1043-41e5-8bb0-6f95a3628022)
+
+
 ---
 
 ## Entscheidung
