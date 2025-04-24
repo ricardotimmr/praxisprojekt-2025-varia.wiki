@@ -1,4 +1,3 @@
-# Exposé  
 **Modulares Webtool zur Erstellung interaktiver Produktdarstellungen für Corporate Websites**  
  
 **Verfasser:** Ricardo Timm  
