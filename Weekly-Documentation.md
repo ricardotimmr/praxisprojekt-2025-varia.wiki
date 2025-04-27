@@ -16,7 +16,7 @@
 
 **Aktivitäten**
 - Erstellung des GitHub-Repositories inkl. erster Projektstruktur (README, Wiki)
-- Visuelle Konzeption des Projekts begonnen Miro-Board
+- Visuelle Konzeption des Projekts begonnen (Miro-Board: Architekturüberlegungen, Komponentenstruktur)
 
 ---
 
@@ -26,3 +26,5 @@
 - Marktrecherche für beide Projektideen durchgeführt
 - Schriftliche Themenanalyse für beide Projektideen erstellt
 - Stakeholder-Analyse für beide Projektideen durchgeführt
+- Concept Maps für beide Themen erstellt
+- Präsentation für das erste Thema erstellt
