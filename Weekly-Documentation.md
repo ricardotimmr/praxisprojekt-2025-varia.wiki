@@ -8,7 +8,6 @@
 - Konkretierung möglicher Projektthemen für das Praxisprojekt im Sommersemester
 - Erste Ausarbeitung eines Projektkonzepts im Bereich interaktive Produktpräsentation auf Webseiten
 - Erste Ausarbeitung eines Projektkonzepts im Bereich Planung von Wettkampfausrüstung für Ausdauersportler:innen
-- Entscheidung für eine grobe inhaltliche und methodische Ausrichtung (Fokus auf Frontend, UX/UI, Webtechnologien)
 - Diskussion möglicher Zielsetzungen für das Praxisprojekt und die anschließende Bachelorarbeit
 
 ---
