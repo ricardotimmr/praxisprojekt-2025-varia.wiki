@@ -32,7 +32,7 @@
 - Mögliche spätere Zielgruppe bei einer Produktisierung als SaaS oder White-Label-Tool  
 - Aktuell nicht Teil des MVPs, aber relevant für Marktpotenzial und langfristige Skalierbarkeit
 
-# Stakeholder-Analyse – Modulares Webtool zur interaktiven Produktdarstellung für Corporate Websites
+# Stakeholdertabelle
 
 | Kategorie                         | Stakeholder                          | Rolle / Nutzung im Projekt                                                                 | Erwartungen / Ziele                                                                 |
 |----------------------------------|--------------------------------------|--------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------|
