@@ -32,6 +32,18 @@
 - Mögliche spätere Zielgruppe bei einer Produktisierung als SaaS oder White-Label-Tool  
 - Aktuell nicht Teil des MVPs, aber relevant für Marktpotenzial und langfristige Skalierbarkeit
 
+# Stakeholder-Analyse – Modulares Webtool zur interaktiven Produktdarstellung für Corporate Websites
+
+| Kategorie                         | Stakeholder                          | Rolle / Nutzung im Projekt                                                                 | Erwartungen / Ziele                                                                 |
+|----------------------------------|--------------------------------------|--------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------|
+| **1. Zielgruppe / Endnutzer:innen** | UX-/UI-Designer:innen                 | Visuelle Gestaltung und Konfiguration interaktiver Produktmodule                           | Intuitive Oberfläche, CI-Anpassung, Vorschau, keine Programmierkenntnisse nötig     |
+|                                  | Frontend-Entwickler:innen            | Integration der Module in bestehende Webprojekte                                           | Saubere Schnittstellen (z. B. Web Components), technische Dokumentation, Wiederverwendbarkeit |
+| **2. Sekundäre Nutzer:innen**     | Marketing- & Content-Teams           | Inhaltliche Anpassung und visuelles Finetuning für Kampagnen                              | Einfache Editierbarkeit, CI-Konformität, einheitliches Markenbild                    |
+|                                  | Projektmanager:innen / Agenturen     | Koordination von Design- und Dev-Teams, Projektverantwortung                              | Effiziente Workflows, reduzierte Abstimmung, verlässliche Tool-Funktionalität       |
+| **3. Projektbeteiligte (Umsetzung)** | Entwickler:in / Designer:in (du selbst) | Konzeption & Umsetzung von Frontend, UX und Modulsystem                                   | Funktionaler Prototyp, technisches & gestalterisches Konzept                        |
+|                                  | Betreuende Lehrperson / Hochschule   | Projektbegleitung und Bewertung                                                            | Wissenschaftlicher Mehrwert, methodische Reflexion, nachvollziehbare Umsetzung       |
+| **4. Potenzielle Erweiterung**    | Agenturkunden / externe Unternehmen  | Mögliche spätere Nutzer:innen bei SaaS- oder White-Label-Vermarktung                      | Anpassbarkeit, Marktfähigkeit, langfristige Skalierbarkeit                          |
+
 ---
 
 # Stakeholder-Analyse - Webtool zur visuellen Wettkampfvorbereitung im Ausdauersport
