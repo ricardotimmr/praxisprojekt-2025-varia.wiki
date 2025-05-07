@@ -1,4 +1,4 @@
-# Webtool zur digitalen Wettkampfvorbereitung für Ausdauersportler:innen
+**Webtool zur digitalen Wettkampfvorbereitung für Ausdauersportler:innen**
 
 **Verfasser:** Ricardo Timm  
 **Modul:** Praxisprojekt  
