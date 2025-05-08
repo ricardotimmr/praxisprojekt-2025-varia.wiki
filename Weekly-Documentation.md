@@ -7,7 +7,7 @@
 **Aktivitäten**
 - Konkretierung möglicher Projektthemen für das Praxisprojekt im Sommersemester
 - Erste Ausarbeitung eines Projektkonzepts im Bereich interaktive Produktpräsentation auf Webseiten
-- Erste Ausarbeitung eines Projektkonzepts im Bereich Planung von Wettkampfausrüstung für Ausdauersportler:innen
+- Entscheidung für eine grobe inhaltliche und methodische Ausrichtung (Fokus auf Frontend, UX/UI, Webtechnologien)
 - Diskussion möglicher Zielsetzungen für das Praxisprojekt und die anschließende Bachelorarbeit
 
 ---
@@ -28,3 +28,23 @@
 - Stakeholder-Analyse für beide Projektideen durchgeführt
 - Concept Maps für beide Themen erstellt
 - Präsentation für das erste Thema erstellt
+
+---
+
+### Woche vom 29.04. bis 05.05.2025
+
+**Aktivitäten**
+*Keine projektbezogenen Tätigkeiten durchgeführt*
+
+---
+
+### Woche vom 06.05. bis 12.05.2025
+
+**Aktivitäten**
+- Forschungsfragen konkretisiert und Varianten erstellt
+- Stakeholder genauer ausgearbeitet
+- Funktionale und nichtfunktionale Anforderungen für das modulare Webtool zur interaktiven Produktdarstellung bestimmt
+- Erste Version der ADR ausgearbeitet (noch ohne finale Entscheidung)
+- Namensfindung für das finale Thema durchgeführt
+- Entscheidung über das finale Thema getroffen
+- Proof of Concepts ausgearbeitet
