@@ -1,4 +1,4 @@
-# Willkommen im Projekt-Wiki: Praxisprojekt 2025
+# Willkommen im Projekt-Wiki: Praxisprojekt 2025 Varia
 
 Dieses Wiki begleitet die inhaltliche und technische Entwicklung eines webbasierten Praxisprojekts im Rahmen des Bachelorstudiengangs Medieninformatik an der TH Köln.
 
