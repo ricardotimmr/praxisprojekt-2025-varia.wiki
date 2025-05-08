@@ -11,3 +11,4 @@
 | ADR 007 | CI-konforme Konfiguration     | Design Token-Management (intern oder via Tool), zentrale Farbsysteme        |
 | ADR 008 | Build- und Tooling-Umgebung   | Vite, Next.js, Create React App, Astro, Parcel, Docker                      |
 | ADR 009 | Accessibility & Testing       | a11y-Standards, Testmethoden, Lighthouse, axe-core, Unit-/E2E-Tests         |
+| ADR 010 | Serverlaufzeit & Tooling-Basis       | Node.js, Deno, Bun         |
