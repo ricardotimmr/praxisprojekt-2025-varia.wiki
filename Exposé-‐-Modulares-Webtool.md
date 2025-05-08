@@ -18,14 +18,15 @@
 
 ---
 
-## Problemfeld & Kontext  
-In der digitalen Produktkommunikation besteht ein wachsender Bedarf an interaktiven und Corporate-Identity-konformen Darstellungsformen für Produkte. Unternehmen müssen komplexe Informationen in einem ästhetisch ansprechenden, technisch sauberen und markenkonformen Rahmen präsentieren.  
+## Problemfeld & Kontext
 
-Aktuell greifen viele Teams auf generische Website-Builder (z. B. Webflow) oder dedizierte Entwicklerlösungen zurück, um einzelne Produktmodule wie Feature-Slider, 360°-Viewer oder Hotspot-Grafiken zu realisieren. Diese Ansätze sind entweder zu unflexibel oder zu aufwändig.  
+In der digitalen Produktkommunikation besteht ein wachsender Bedarf an interaktiven und Corporate-Identity-konformen Darstellungsformen für Produkte. Unternehmen müssen komplexe Informationen in einem ästhetisch ansprechenden, technisch sauberen und markenkonformen Rahmen präsentieren (vgl. Norman 2013; Nielsen Norman Group).
 
-Vor allem Agenturen fehlt ein visuelles Tool, das gestalterische Freiheit und technische Integrität vereint.  
+Aktuell greifen viele Teams auf generische Website-Builder (z. B. Webflow) oder dedizierte Entwicklerlösungen zurück, um einzelne Produktmodule wie Feature-Slider, 360°-Viewer oder Hotspot-Grafiken zu realisieren. Diese Ansätze sind entweder zu unflexibel oder zu aufwändig (vgl. Frost 2016).
 
-Das Projekt bewegt sich im Schnittfeld von Frontend-Webentwicklung, UX/UI-Design, komponentenbasierter Gestaltung und digitalem Produktmarketing. Das geplante Tool soll Designer:innen, Entwickler:innen und Marketing-Teams gleichermaßen unterstützen und so die Kollaboration verbessern.
+Vor allem Agenturen fehlt ein visuelles Tool, das gestalterische Freiheit und technische Integrität vereint – ein System, das die Vorteile von komponentenbasierten Designsystemen mit einer anwenderfreundlichen Konfigurationsoberfläche kombiniert (vgl. Krug 2014).
+
+Das Projekt bewegt sich im Schnittfeld von Frontend-Webentwicklung, UX/UI-Design, komponentenbasierter Gestaltung und digitalem Produktmarketing. Das geplante Tool soll Designer:innen, Entwickler:innen und Marketing-Teams gleichermaßen unterstützen und so die Kollaboration verbessern (vgl. Nielsen Norman Group).
 
 ---
 
@@ -94,3 +95,51 @@ Die wissenschaftliche Reflexion erfolgt entlang der Themen UX, Designsysteme und
 - Frost, B. (2016). *Atomic Design*.  
 - Norman, D. (2013). *The Design of Everyday Things*.  
 - Nielsen Norman Group – [https://www.nngroup.com](https://www.nngroup.com)
+
+## Weiterführende Quellen
+
+### 1. Interaktive Produktkommunikation & Conversion
+
+- **Chaffey, D., & Ellis-Chadwick, F. (2019).** *Digital Marketing*. Pearson Education.  
+  → Zeigt, wie wichtig interaktive Inhalte und personalisierte Nutzerführung für Conversion-Optimierung sind.
+
+- **HubSpot (2023).** *The State of Marketing Report*.  
+  → Datenbasierter Überblick über den steigenden Einsatz von interaktiven Web-Elementen im Marketing.  
+  [https://www.hubspot.com/state-of-marketing](https://www.hubspot.com/state-of-marketing)
+
+---
+
+### 2. Modularität & Komponentenarchitektur
+
+- **Frost, B. (2016).** *Atomic Design*.  
+  → Fundamentales Werk zu komponentenbasierter UI-Gestaltung.
+
+- **Wirth, M. (2020).** *Design Systems Handbook*. InVision.  
+  → Zeigt die Notwendigkeit von modularen, wiederverwendbaren UI-Komponenten in agenturbasierten Projekten.  
+  [https://www.designbetter.co/design-systems-handbook](https://www.designbetter.co/design-systems-handbook)
+
+---
+
+### 3. UX/UI-Relevanz für Tool-Design
+
+- **Krug, S. (2014).** *Don't Make Me Think*.  
+  → Klassiker zum Thema Usability und intuitives Interface-Design.
+
+- **Norman, D. (2013).** *The Design of Everyday Things*.  
+  → Psychologische Grundlagen für nutzerfreundliche Systeme.
+
+- **Nielsen Norman Group**  
+  → Empirisch fundierte UX-Richtlinien (z. B. zu Visual Hierarchy, Interaktion, Verständlichkeit).  
+  [https://www.nngroup.com](https://www.nngroup.com)
+
+---
+
+### 4. Marktanalyse / Branchensicht
+
+- **McKinsey & Company (2021).** *The Future of Personalization in Digital Commerce*.  
+  → Zeigt die steigende Bedeutung maßgeschneiderter Produktkommunikation im E-Commerce.  
+  [https://www.mckinsey.com/business-functions/marketing-and-sales/our-insights](https://www.mckinsey.com/business-functions/marketing-and-sales/our-insights)
+
+- **Statista (2023).** *Umsätze im Marktsegment „Website Builders“ weltweit*.  
+  → Belegt die Marktdynamik im Umfeld von No-Code-/Low-Code-Tools und CMS-Modulen.  
+  [https://www.statista.com](https://www.statista.com)
