@@ -23,7 +23,6 @@ Dieses Wiki dient als zentrale Dokumentationsplattform für:
 - [Anforderungsanalyse](./Anforderungsanalyse)
 - [Commits Guideline](./Commits-Guideline)
 - [Concept Map](./Concept-Map)
-- [Exposé ‐ Digitale Wettkampfvorbereitung](./Exposé-Digitale-Wettkampfvorbereitung)
 - [Exposé ‐ Modulares Webtool](./Exposé-Modulares-Webtool)
 - [Forschungsfragen](./Forschungsfragen)
 - [Marktrecherche](./Marktrecherche)
