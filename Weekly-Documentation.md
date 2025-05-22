@@ -48,3 +48,13 @@
 - Namensfindung für das finale Thema durchgeführt
 - Entscheidung über das finale Thema getroffen
 - Proof of Concepts ausgearbeitet
+
+---
+
+### Woche vom 13.05. bis 19.05.2025
+
+**Aktivitäten**
+- Erste zwei Low-Fidelity-Versionen eines Prototyps für die Main Page erstellt
+- Erste User Flows erstellt
+- Offene Fragen von Volker aus dem letzten Treffen geklärt
+- Personas erstellt
