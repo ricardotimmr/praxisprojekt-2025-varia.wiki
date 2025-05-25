@@ -1,4 +1,4 @@
-# Erweiterbare Konfigurationsmodule – Modulares Webtool zur Produktdarstellung
+# Zukünftige Erweiterungen für die Webapp – Modulares Webtool zur Produktdarstellung
 
 | Nr.     | Modul-Titel                                | Beschreibung                                                                                                 | Einsatzmöglichkeit / Nutzen                          |
 |---------|---------------------------------------------|--------------------------------------------------------------------------------------------------------------|------------------------------------------------------|
@@ -19,3 +19,91 @@
 | **M15** | Kontext-/Szenenwechsler                     | Darstellung des Produkts in verschiedenen Umgebungen (z. B. Büro, Outdoor, Zuhause)                         | Hilft bei der Vorstellung des Einsatzkontexts        |
 | **M16** | Animationen & Interaktive Effekte           | Mikrointeraktionen beim Scrollen, Hovern oder Klicken                                                       | Steigert die gefühlte Qualität & Nutzerbindung       |
 | **M17** | Maßstabs-/Größenvergleichs-Modul            | Vergleich des Produkts mit bekannten Größen (Hand, Smartphone etc.)                                         | Hilft bei der räumlichen Einordnung                  |
+
+# Erweiterte Funktionen
+
+## Hotspot-Grafiken
+
+- **Verschiedene Hotspot-Typen**
+  - Video-Hotspots: Starten beim Klick ein eingebettetes Video.
+  - Link-Hotspots: Öffnen externe Webseiten.
+  - Info-Hotspots: Zeigen detaillierte Informationen in einem Modal.
+
+- **Anpassbare Hotspot-Symbole**
+  - Auswahl aus Symbol-Bibliothek.
+  - Möglichkeit zum Hochladen eigener SVG-Icons.
+
+- **Interaktives Hotspot-Positioning**
+  - Drag-and-Drop-Funktion zur Platzierung auf dem Vorschaubild.
+
+---
+
+## Verbesserungen am 360°-Viewer
+
+- **Autoplay-Option**
+  - Automatisches Drehen des Objekts mit einstellbarer Geschwindigkeit.
+
+- **Zoom-Funktionalität**
+  - Vergrößern/Verkleinern der Produktansicht per Maus oder Gestensteuerung.
+
+- **Hotspot-Integration**
+  - Interaktive Hotspots direkt in der 360°-Ansicht platzierbar.
+
+---
+
+## Erweiterungen des Designsystems
+
+- **Schriftauswahl**
+  - Integration von Google Fonts oder eigene Schriftarten.
+
+- **Feingranulare Typografie-Steuerung**
+  - Steuerung von Schriftgrößen, Zeilenhöhen, Zeichenabständen.
+
+- **Benutzerdefiniertes CSS**
+  - Optionaler CSS-Editor für fortgeschrittene Nutzer:innen.
+
+---
+
+## Benutzerverwaltung & Cloud-Speicherung
+
+- **Presets in Datenbank speichern**
+  - Zentrale Speicherung (z. B. mit Firebase Firestore) für plattformübergreifenden Zugriff und Sharing.
+
+- **Benutzerauthentifizierung**
+  - Anmeldesystem zur Verknüpfung von Presets mit Benutzerkonten.
+
+---
+
+## Barrierefreiheit (Accessibility)
+
+- **Erweiterte ARIA-Attribute**
+  - Optimierte Unterstützung für Screenreader.
+
+- **Tastaturnavigation**
+  - Vollständige Bedienung per Tastatur.
+
+- **Farbkontrast-Checker**
+  - Tool zur Prüfung der Lesbarkeit und Konformität mit WCAG-Richtlinien.
+
+---
+
+## Performance-Optimierung
+
+- **Lazy Loading**
+  - Nachladen von Bildern bei Bedarf zur Reduzierung der Ladezeit.
+
+- **Bildoptimierung**
+  - Unterstützung moderner Bildformate wie WebP und responsive Images.
+
+---
+
+## Konfigurationsfeatures
+
+- **Rückgängig/Wiederherstellen-Funktion**
+  - Undo/Redo für Änderungen an Konfigurationen.
+
+- **Versionshistorie**
+  - Rückgriff auf frühere Versionen von Modulkonfigurationen.
+
+- **Kollaborationsfunktionen**
+  - Mehrere Benutzer können simultan an einem Modul arbeiten.
