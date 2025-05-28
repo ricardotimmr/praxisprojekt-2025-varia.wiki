@@ -58,3 +58,12 @@
 - Erste User Flows erstellt
 - Offene Fragen von Volker aus dem letzten Treffen geklärt
 - Personas erstellt
+
+---
+
+### Woche vom 20.05. bis 26.05.2025
+
+**Aktivitäten**
+- Design 1.0 für die Landing Page erstellt
+- Design 1.0 für die drei Grundmodule der Werkstatt-Page erstellt
+- Hotspot-Grafik als weiteres Proof of Concept aufgenommen
