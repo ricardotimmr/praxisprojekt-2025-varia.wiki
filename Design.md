@@ -1,4 +1,4 @@
-# Prototyping – Modulares Webtool zur Produktdarstellung (Low-Fidelity)
+# Design – Modulares Webtool zur Produktdarstellung
 
 ## Version 1.0 – Erste Grundstruktur
 
