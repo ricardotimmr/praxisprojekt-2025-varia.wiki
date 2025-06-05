@@ -67,3 +67,20 @@
 - Design 1.0 für die Landing Page erstellt
 - Design 1.0 für die drei Grundmodule der Werkstatt-Page erstellt
 - Hotspot-Grafik als weiteres Proof of Concept aufgenommen
+
+---
+
+### Woche vom 27.05. bis 02.06.2025
+
+**Aktivitäten**
+- Anforderungen nach Glossar-Vorlage umgeschrieben
+- PoCs enger spezifiziert
+
+---
+
+### Woche vom 03.06. bis 09.06.2025
+
+**Aktivitäten**
+- Design angepasst, Konfigurator auf ein Links-Rechts-Layout umgestellt
+- PoC 1 entwickelt
+- PoC 2 entwickelt
