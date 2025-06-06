@@ -75,6 +75,7 @@
 **Aktivitäten**
 - Anforderungen nach Glossar-Vorlage umgeschrieben
 - PoCs enger spezifiziert
+- Anforderungen nach der Vorlage im Glossar umgeschrieben
 
 ---
 
@@ -82,5 +83,7 @@
 
 **Aktivitäten**
 - Design angepasst, Konfigurator auf ein Links-Rechts-Layout umgestellt
-- PoC 1 entwickelt
-- PoC 2 entwickelt
+- PoC 1 – Feature-Slider Modul entwickelt
+- PoC 2 – 360°-Viewer Modul entwickelt
+- PoC 3 – Hotspot-Grafik Modul entwickelt
+- PoC 4 – Live-Preview implementiert
