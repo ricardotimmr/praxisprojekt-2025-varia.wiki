@@ -87,3 +87,7 @@
 - PoC 2 – 360°-Viewer Modul entwickelt
 - PoC 3 – Hotspot-Grafik Modul entwickelt
 - PoC 4 – Live-Preview implementiert
+- PoC 5 – Modul-Bibliothek mit auswählbaren Komponenten entwickelt
+- PoC 6 – CI-Anpassung ermöglichen entwickelt
+- PoC 8 – Responsives Verhalten der Module entwickelt
+- Literatur- und Quellenrecherche für die wissenschaftliche Ausarbeitung durchgeführt
