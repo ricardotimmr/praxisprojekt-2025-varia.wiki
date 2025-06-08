@@ -98,8 +98,3 @@
 - **Mozilla Developer Network (MDN) – Web Components Guide**  
   Best Practices zur Implementierung und Integration.  
   [https://developer.mozilla.org/en-US/docs/Web/Web_Components](https://developer.mozilla.org/en-US/docs/Web/Web_Components)
-
----
-
-> **Hinweis:**  
-> Die genannten Werke decken sowohl gestalterische als auch technische Aspekte deiner Forschungsfrage ab. Sie bieten theoretische Fundierung und aktuelle Praxisbeispiele.
