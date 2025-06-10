@@ -75,7 +75,6 @@
 **Aktivitäten**
 - Anforderungen nach Glossar-Vorlage umgeschrieben
 - PoCs enger spezifiziert
-- Anforderungen nach der Vorlage im Glossar umgeschrieben
 
 ---
 
