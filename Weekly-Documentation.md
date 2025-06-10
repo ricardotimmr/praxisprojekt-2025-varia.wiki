@@ -82,7 +82,6 @@
 ### Woche vom 03.06. bis 09.06.2025
 
 **Aktivitäten**
-- Design angepasst, Konfigurator auf ein Links-Rechts-Layout umgestellt
 - PoC 1 – Feature-Slider Modul entwickelt
 - PoC 2 – 360°-Viewer Modul entwickelt
 - PoC 3 – Hotspot-Grafik Modul entwickelt
