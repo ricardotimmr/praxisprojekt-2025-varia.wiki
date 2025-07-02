@@ -89,3 +89,22 @@
 - PoC 6 – CI-Anpassung ermöglichen entwickelt
 - PoC 8 – Responsives Verhalten der Module entwickelt
 - Literatur- und Quellenrecherche für die wissenschaftliche Ausarbeitung durchgeführt
+
+### Woche vom 10.06. bis 16.06.2025
+
+**Aktivitäten**
+- PoC 9 – Inhaltliche Bearbeitung ohne Code entwickelt
+
+---
+
+### Woche vom 17.06. bis 23.06.2025
+
+**Aktivitäten**
+- PoC 10 – Modul-Presets / Vorlagenfunktion entwickelt
+
+---
+
+### Woche vom 01.07. bis 07.07.2025
+
+**Aktivitäten**
+- Finales Thema für das Projekt festgelegt
