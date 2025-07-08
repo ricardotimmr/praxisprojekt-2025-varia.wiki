@@ -4,6 +4,8 @@
 
 2. **Konzeption und prototypische Umsetzung eines modularen Web-Editors zur digitalen Produktinszenierung mit Exportfunktion interaktiver Komponenten**  
 
+3. **Konzeption und prototypische Umsetzung eines webbasierten Tools zur Erstellung interaktiver, wiederverwendbarer Module für die digitale Produktinszenierung**
+
 ---
 
 ### Weitere (archivierte) Vorschläge
