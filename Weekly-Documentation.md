@@ -108,3 +108,14 @@
 
 **Aktivitäten**
 - Finales Thema für das Projekt festgelegt
+
+---
+
+### Woche vom 08.07. bis 14.07.2025
+- Literaturrecherche
+
+---
+
+### Woche vom 15.07. bis 21.07.2025
+- Struktur der schriftlichen Ausarbeitung festgelegt
+- Kompakteres Design der Modulkonfiguration
