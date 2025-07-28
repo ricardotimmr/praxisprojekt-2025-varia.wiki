@@ -98,3 +98,22 @@
 - **Mozilla Developer Network (MDN) – Web Components Guide**  
   Best Practices zur Implementierung und Integration.  
   [https://developer.mozilla.org/en-US/docs/Web/Web_Components](https://developer.mozilla.org/en-US/docs/Web/Web_Components)
+
+## 9. Erweiterte Quellen
+
+- **Lamine, Y., & Cheng, J. (2022). "Understanding and Supporting the Design Systems Practice." _arXiv_.**  
+  > „Leaders of design system projects faced considerable challenges when evolving their design systems to make them both capable of capturing stable design knowledge and flexible to the needs of the various concrete products.“  
+  🔗 [arxiv.org/abs/2205.10713](https://arxiv.org/abs/2205.10713)  
+  → Nützlich zur Gestaltung des Tools als Plattform, die Stabilität (CI) und Flexibilität (Gestaltung) vereint.
+
+- **Ionic / HubSpot (2019). "Guide to Building Design Systems With Web Components".**  
+  > „One of the most appealing benefits of Web Components is the fact that they give your development teams the flexibility to choose the underlying tools and frameworks—and versions of those frameworks—that they prefer.“  
+  🔗 [cdn2.hubspot.net](https://cdn2.hubspot.net/hubfs/3776657/Guide%20to%20Building%20Design%20Systems%20With%20Web%20Components_August%202019.pdf)  
+  → Zeigt Framework-Unabhängigkeit und Wiederverwendbarkeit als Erfolgsfaktoren.
+
+- **Bridge the Gap Dev Blog (2024). "Web Components in Action – How to Build a Design System".**  
+  > „Web Components are a powerful tool for building modular, reusable components in web development… they consist of a set of web platform APIs that allow you to create custom, encapsulated HTML elements that can be reused across different projects and frameworks.“  
+  🔗 [bridge-the-gap.dev/blog/web-components-in-action](https://bridge-the-gap.dev/blog/web-components-in-action)  
+  → Praxisnahe Erklärung der Wiederverwendbarkeit und Designsystem-Integration.
+
+---
