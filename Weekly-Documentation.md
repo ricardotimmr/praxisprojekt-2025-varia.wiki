@@ -119,3 +119,26 @@
 ### Woche vom 15.07. bis 21.07.2025
 - Struktur der schriftlichen Ausarbeitung festgelegt
 - Kompakteres Design der Modulkonfiguration
+
+---
+
+### Woche vom 22.07. bis 28.07.2025
+- Kapitel 1 Einleitung verfasst
+
+---
+
+### Woche vom 29.07. bis 04.08.2025
+- Kapitel 2 Theoretischer Hintergrund verfasst
+
+---
+
+### Woche vom 05.08. bis 11.08.2025
+- Kapitel 3 Methodik verfasst
+
+---
+
+### Woche vom 11.08. bis 17.08.2025
+- Tailwind & PostCSS angepasst: Content-Globs auf ts/tsx/js/jsx erweitert, neues PostCSS-Plugin eingebunden, Build-Warnungen behoben
+- Shared-Layer übernommen: utils, use-mobile und use-toast integriert; Imports auf @/… vereinheitlicht
+- UI-Grundbausteine eingebaut: Button, Input, Label, Card usw.
+- Overlays & Menüs integriert: Dialog, Drawer, Popover, Dropdown, Menubar, Kontext-/Navigationsmenü, Sheet
