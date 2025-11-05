@@ -142,3 +142,84 @@
 - Shared-Layer übernommen: utils, use-mobile und use-toast integriert; Imports auf @/… vereinheitlicht
 - UI-Grundbausteine eingebaut: Button, Input, Label, Card usw.
 - Overlays & Menüs integriert: Dialog, Drawer, Popover, Dropdown, Menubar, Kontext-/Navigationsmenü, Sheet
+
+---
+
+### Woche vom 19.08. bis 25.08.2025
+**Aktivitäten**
+- PoC 10 – Exportfunktion der Module fertiggestellt (Export als HTML-Snippet, React-Component und Web Component)
+- Konsistenzcheck der Exportausgabe in Bezug auf Styles (Tailwind-Klassen, Variable Tokens)
+
+---
+
+### Woche vom 26.08. bis 01.09.2025
+**Aktivitäten**
+- Beginn der Zusammenführung aller PoCs in einen einheitlichen Prototypen
+- Technischer Abgleich der unterschiedlichen Codebasen (Feature-Slider / Hotspot-Grafik / 360° Viewer)
+
+---
+
+### Woche vom 02.09. bis 08.09.2025
+**Aktivitäten**
+- Migration der bestehenden Module von React + JavaScript in React + TypeScript
+- Projektstrukturierung für zukünftige Erweiterbarkeit (TailwindCSS konsolidiert)
+
+---
+
+### Woche vom 09.09. bis 15.09.2025
+
+---
+
+### Woche vom 16.09. bis 22.09.2025
+**Aktivitäten**
+- UI-Layout der Werkstatt-Seite verfeinert
+- Interaktionsfluss zwischen Werkzeugleiste und Live-Preview optimiert
+
+---
+
+### Woche vom 23.09. bis 29.09.2025
+**Aktivitäten**
+- Anpassungen zur verbesserten Responsivität der Module (Breakpoint-basierte Layoutsystematik)
+
+---
+
+### Woche vom 30.09. bis 06.10.2025
+**Aktivitäten**
+- Fortschritt an der schriftlichen Ausarbeitung (Kapitel zu PoC-Struktur und Methodik erweitert)
+- Dokumentation der Entwicklungsentscheidungen in ADR-Format ergänzt
+
+---
+
+### Woche vom 07.10. bis 13.10.2025
+**Aktivitäten**
+- Stabilisierung und Testing des Gesamtsystems
+- Vorbereitung der finalen Fertigstellung und Abstimmung des verbleibenden Umfangs
+
+---
+
+### Woche vom 14.10. bis 20.10.2025
+**Aktivitäten**
+- Abstimmung mit Betreuer bzgl. Abschlusszeitplan
+- Abschlussentwicklung der Modul- und Konfigurationsansichten
+
+---
+
+### Woche vom 21.10. bis 27.10.2025
+**Aktivitäten**
+- Finales UI-Polishing (Spacing, Farbe, Abstände)
+- Konsistenztests der Export-Outputs in allen drei Exportformaten
+
+---
+
+### Woche vom 28.10. bis 02.11.2025
+**Aktivitäten**
+- Abschließende Fehlerbehebungen
+- Code-Clean-Up und Refactoring
+
+---
+
+### Woche vom 03.11. bis 09.11.2025
+**Aktivitäten**
+- Neue Funktion ergänzt: Vollbild-Vorschau der konfigurierten Module im Live-Preview
+- Schriftliche Ausarbeitung abgeschlossen
+- Planung und Vorbereitung der Bilddokumentation und des Abschlussvideos
